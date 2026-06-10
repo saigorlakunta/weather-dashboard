@@ -1,4 +1,3 @@
-const API_KEY = "d64a001442b00d13200715ed7459ddb0";
 
 // Elements
 const cityInput = document.getElementById("cityInput");
