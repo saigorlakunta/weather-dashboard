@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+
+    <div class="container mx-auto px-4 py-6">
+
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold">
+                🌦️ Weather Dashboard
+            </h1>
+            <p class="text-gray-400 mt-2">
+                Real Time Weather Application
+            </p>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex flex-col md:flex-row gap-4 mb-8">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                class="flex-1 p-4 rounded-xl bg-slate-900 border border-slate-700 outline-none"
+            >
+
+            <button
+                id="searchBtn"
+                class="bg-blue-600 hover:bg-blue-700 px-6 py-4 rounded-xl font-semibold"
+            >
+                Search
+            </button>
+
+            <button
+                id="locationBtn"
+                class="bg-green-600 hover:bg-green-700 px-6 py-4 rounded-xl font-semibold"
+            >
+                📍 Location
+            </button>
+
+            <button
+                id="themeBtn"
+                class="bg-purple-600 hover:bg-purple-700 px-6 py-4 rounded-xl font-semibold"
+            >
+                🌙 Theme
+            </button>
+
+        </div>
+
+        <!-- Main Weather Section -->
+        <div class="grid lg:grid-cols-4 gap-4 mb-8">
+
+            <!-- Main Card -->
+            <div class="lg:col-span-1 bg-slate-900 rounded-2xl p-6 shadow-lg">
+
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h2 id="cityName" class="text-3xl font-bold">
+                            Bengaluru
+                        </h2>
+
+                        <p id="country" class="text-gray-400">
+                            IN
+                        </p>
+                    </div>
+
+                    <img
+                        id="weatherIcon"
+                        src=""
+                        alt=""
+                        class="w-20 h-20"
+                    >
+                </div>
+
+                <div class="mt-6">
+                    <h1 id="temperature"
+                        class="text-6xl font-bold">
+                        29°C
+                    </h1>
+
+                    <p id="weatherCondition"
+                       class="text-gray-300 mt-2">
+                        Overcast Clouds
+                    </p>
+
+                    <p id="currentDate"
+                       class="text-gray-500 mt-3">
+                        Date
+                    </p>
+
+                    <p id="feelsLike"
+                       class="text-gray-400 mt-2">
+                        Feels Like: 31°C
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="lg:col-span-3">
+
+                <div class="grid md:grid-cols-4 grid-cols-2 gap-4">
+
+                    <div class="card">
+                        <p>💧 Humidity</p>
+                        <h3 id="humidity">--%</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>🌬️ Wind</p>
+                        <h3 id="wind">-- km/h</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>🌡️ Pressure</p>
+                        <h3 id="pressure">-- hPa</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>👁️ Visibility</p>
+                        <h3 id="visibility">-- km</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>🌅 Sunrise</p>
+                        <h3 id="sunrise">--</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>🌇 Sunset</p>
+                        <h3 id="sunset">--</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>🔥 Max Temp</p>
+                        <h3 id="maxTemp">--°C</h3>
+                    </div>
+
+                    <div class="card">
+                        <p>❄️ Min Temp</p>
+                        <h3 id="minTemp">--°C</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Hourly Forecast -->
+        <div class="mb-10">
+
+            <h2 class="text-2xl font-bold mb-4">
+                Hourly Forecast
+            </h2>
+
+            <div
+                id="hourlyForecast"
+                class="flex gap-4 overflow-x-auto pb-4"
+            >
+
+                <!-- JS Generated -->
+
+            </div>
+
+        </div>
+
+        <!-- 5 Day Forecast -->
+        <div>
+
+            <h2 class="text-2xl font-bold mb-4">
+                5 Day Forecast
+            </h2>
+
+            <div
+                id="forecastContainer"
+                class="grid lg:grid-cols-5 md:grid-cols-3 grid-cols-2 gap-4"
+            >
+
+                <!-- JS Generated -->
+
+            </div>
+
+        </div>
+
+        <!-- Loading -->
+        <div
+            id="loader"
+            class="hidden fixed inset-0 bg-black/50 flex items-center justify-center"
+        >
+            <div
+                class="w-16 h-16 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"
+            ></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

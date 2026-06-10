@@ -1,0 +1,332 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #1e293b
+    );
+    transition:0.4s ease;
+}
+
+/* Light Mode */
+body.light{
+    background:linear-gradient(
+        135deg,
+        #e0f2fe,
+        #f8fafc,
+        #dbeafe
+    );
+    color:#111827;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+    height:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#2563eb;
+}
+
+/* Glass Cards */
+
+.card{
+    background:rgba(15,23,42,.8);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:20px;
+    transition:.3s ease;
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.2);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:
+    0 15px 35px rgba(59,130,246,.2);
+}
+
+.card p{
+    color:#94a3b8;
+    font-size:.95rem;
+}
+
+.card h3{
+    margin-top:10px;
+    font-size:1.3rem;
+    font-weight:700;
+    color:white;
+}
+
+/* Light mode cards */
+
+body.light .card{
+    background:rgba(255,255,255,.8);
+}
+
+body.light .card h3{
+    color:#111827;
+}
+
+body.light .card p{
+    color:#4b5563;
+}
+
+/* Search Input */
+
+#cityInput{
+    transition:.3s ease;
+}
+
+#cityInput:focus{
+    border-color:#3b82f6;
+    box-shadow:
+    0 0 0 3px rgba(59,130,246,.2);
+}
+
+/* Buttons */
+
+button{
+    transition:.3s ease;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+/* Current Weather Card */
+
+#temperature{
+    background:linear-gradient(
+        90deg,
+        #38bdf8,
+        #3b82f6
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+#weatherIcon{
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Hourly Forecast Cards */
+
+.hour-card{
+    min-width:130px;
+    background:rgba(15,23,42,.85);
+    border-radius:18px;
+    padding:18px;
+    text-align:center;
+    transition:.3s ease;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.hour-card:hover{
+    transform:translateY(-4px);
+}
+
+.hour-card img{
+    width:60px;
+    margin:auto;
+}
+
+.hour-card h4{
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+.hour-card p{
+    color:#94a3b8;
+    font-size:.9rem;
+}
+
+body.light .hour-card{
+    background:white;
+}
+
+body.light .hour-card p{
+    color:#4b5563;
+}
+
+/* Forecast Cards */
+
+.forecast-card{
+    background:rgba(15,23,42,.85);
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s ease;
+}
+
+.forecast-card:hover{
+    transform:translateY(-5px);
+}
+
+.forecast-card img{
+    width:70px;
+    margin:auto;
+}
+
+.forecast-card h3{
+    margin-top:10px;
+    font-size:1.1rem;
+    font-weight:600;
+}
+
+.forecast-card p{
+    color:#94a3b8;
+    margin-top:5px;
+}
+
+body.light .forecast-card{
+    background:white;
+}
+
+body.light .forecast-card p{
+    color:#4b5563;
+}
+
+/* Loader */
+
+#loader{
+    z-index:9999;
+}
+
+#loader div{
+    width:70px;
+    height:70px;
+}
+
+/* Glass Effect Main Weather Card */
+
+.bg-slate-900{
+    background:rgba(15,23,42,.8) !important;
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+body.light .bg-slate-900{
+    background:rgba(255,255,255,.8) !important;
+}
+
+/* Weather Animation Backgrounds */
+
+.sunny{
+    background:
+    linear-gradient(
+        135deg,
+        #f59e0b,
+        #fbbf24,
+        #fde68a
+    );
+}
+
+.cloudy{
+    background:
+    linear-gradient(
+        135deg,
+        #475569,
+        #64748b,
+        #94a3b8
+    );
+}
+
+.rainy{
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+}
+
+.snowy{
+    background:
+    linear-gradient(
+        135deg,
+        #e2e8f0,
+        #cbd5e1,
+        #f8fafc
+    );
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    #temperature{
+        font-size:3rem;
+    }
+
+    .card{
+        padding:15px;
+    }
+
+    .hour-card{
+        min-width:110px;
+    }
+
+    .forecast-card{
+        padding:15px;
+    }
+}
+
+@media(max-width:480px){
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    #temperature{
+        font-size:2.7rem;
+    }
+
+    .hour-card{
+        min-width:100px;
+    }
+}
