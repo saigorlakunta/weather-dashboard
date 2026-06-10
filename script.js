@@ -1,4 +1,3 @@
-
 // Elements
 const cityInput = document.getElementById("cityInput");
 const searchBtn = document.getElementById("searchBtn");
